@@ -39,11 +39,7 @@
 	  FILE_NAME varchar(50) DEFAULT NULL
 	);
 
-	CREATE TABLE deals_per_curr_count (
-	  ORDER_CURR varchar(45) NOT NULL,
-	  DEAL_COUNT varchar(45) DEFAULT NULL,
-	  PRIMARY KEY (ORDER_CURR)
-	) ;
+
 
 ##  /* creating procedure */
 
