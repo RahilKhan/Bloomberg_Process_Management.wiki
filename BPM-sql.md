@@ -46,7 +46,8 @@ CREATE TABLE `deals_per_curr_count` (
   PRIMARY KEY (`ORDER_CURR`)
 ) 
 
-CREATE DEFINER=`root`@`localhost` PROCEDURE `processImportedCsvRecords`(IN fileName varchar(45))
+##  /* creating procedure */
+PROCEDURE processImportedCsvRecords(IN fileName varchar(45))
 BEGIN
 
 	-- Declare a variable
