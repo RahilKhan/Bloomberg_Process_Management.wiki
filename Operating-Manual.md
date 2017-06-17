@@ -1,7 +1,11 @@
 ## Introduction	
 	This application provides the utility to upload csv file.
-	It displays count of total deals uploaded, accepted deal, rejected deals and total no. of dealing currencies.
-	It also display a bar-graph deals per currency.
+	It displays count of 
+	1. Deals uploaded, 
+	2. Accepted deals, 
+	3. rejected deals and 
+	4. Dealing currencies.
+	It display count of deals per currency in form of a bar-graph.
 
 ## Known Issues:-
 	1. Upon csv upload, the page navigates away from dashboard.
