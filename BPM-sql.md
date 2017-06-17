@@ -51,8 +51,7 @@ CREATE TABLE `deals_per_curr_count` (
 
 PROCEDURE processImportedCsvRecords(IN fileName varchar(45))
 BEGIN
-
-	-- Declare a variable
+        -- Declare a variable
 	Declare error1602 Varchar(1) default 'N' ;
 
 	-- Insert record in deals_csv_import_accepted table
