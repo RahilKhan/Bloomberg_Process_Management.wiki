@@ -48,9 +48,8 @@ CREATE TABLE `deals_per_curr_count` (
 
 ##  /* creating procedure */
 
-CRPROCEDURE `processImportedCsvRecords`(IN fileName varchar(45))
+PROCEDURE processImportedCsvRecords(IN fileName varchar(45))
 BEGIN
-
 	-- Declare a variable
 	Declare error1602 Varchar(1) default 'N' ;
 
@@ -86,6 +85,4 @@ BEGIN
 		-- SELECT distinct ORDER_CURR_ISO, count(ORDER_CURR_ISO) from bpm.deals_csv_import_accepted 
 		-- group by ORDER_CURR_ISO;      	
 	END;
-
- 
 END
