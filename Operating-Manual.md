@@ -1,5 +1,5 @@
-## *Introduction	
-	  This application provides the utility to upload csv file.
+## Introduction	
+	 *This application provides the utility to upload csv file.
 	  It displays count of 
 	  1. Deals uploaded, 
 	  2. Accepted deals, 
