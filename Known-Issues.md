@@ -1,0 +1,3 @@
+1. Upon csv upload, the page navigates away from dashboard.
+   User has to click back button and refresh page to view updated dashboard details. 
+2. Rejected record does not include count of duplicate records.
