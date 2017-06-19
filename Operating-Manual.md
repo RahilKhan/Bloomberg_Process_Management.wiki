@@ -9,7 +9,7 @@
 
 	*It display count of deals per currency in form of a bar-graph.
 	*File upload process takes 5sec approx to load csv data into temporary file.
-	*Once the file is uploaded the the temp data is processed into valid and invalid records and stored in respective 
+	*Once the file is uploaded the temp data is processed into valid and invalid records and stored in respective 
 	   tables.
 
 
