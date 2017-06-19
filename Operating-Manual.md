@@ -5,6 +5,7 @@
 	  2. Accepted deals, 
 	  3. rejected deals and 
 	  4. Dealing currencies.
+	  5. Deals/Currency bar-graph
 
 	*It display count of deals per currency in form of a bar-graph.
 	*File upload process takes 5sec approx to load csv data into temporary file.
